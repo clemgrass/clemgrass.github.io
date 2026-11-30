@@ -17,6 +17,8 @@ email: cgrassdev@gmail.com
 linkedin: https://www.linkedin.com/in/clemente-grass-briones/
 github: https://github.com/clemgrass
 itchio: https://cgrassdev.itch.io/
+contour: https://contour.clemgrass.workers.dev/
+fotos: https://foto.clemgrass.workers.dev/
 
 # sí = títulos estilo videojuego ("Partida en curso"); no = títulos neutros ("Actualmente").
 modo_gamer: sí
