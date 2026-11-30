@@ -22,6 +22,8 @@ test('build real', () => {
   assert.ok(!/fonts\.googleapis|(href|src)="\//.test(html));
   assert.ok(html.includes('mailto:cgrassdev@gmail.com'));
   assert.ok(html.includes('href="https://cgrassdev.itch.io/"'));
+  assert.ok(html.includes('href="https://contour.clemgrass.workers.dev/"'));
+  assert.ok(html.includes('href="https://foto.clemgrass.workers.dev/"'));
 });
 
 test('build: tarjetas, orden y textos', () => {
